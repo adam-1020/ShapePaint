@@ -80,3 +80,7 @@ ShapePaint          – JFrame, menu bar, status labels
 ```
 
 ## Application Preview
+
+<img width="1150" height="621" alt="Screenshot From 2026-05-28 09-31-18" src="https://github.com/user-attachments/assets/5d61a32d-967d-4503-9e32-0b6cfc24fe8b" />
+
+<img width="1150" height="621" alt="Screenshot From 2026-05-28 09-32-56" src="https://github.com/user-attachments/assets/7b0ac787-17e0-40a4-b193-f56438a5d104" />
